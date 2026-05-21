@@ -1,0 +1,127 @@
+﻿<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg" width="1200" height="630">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#0A1200"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="50%" cy="60%" r="50%">
+      <stop offset="0%" stop-color="rgba(166,255,0,0.12)"/>
+      <stop offset="100%" stop-color="rgba(166,255,0,0)"/>
+    </radialGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DFFF72"/>
+      <stop offset="100%" stop-color="#7AFF00"/>
+    </linearGradient>
+    <filter id="eyeGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- BG -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <!-- Grid lines -->
+  <line x1="0" y1="1" x2="1200" y2="1" stroke="rgba(166,255,0,0.08)" stroke-width="1"/>
+  <line x1="0" y1="629" x2="1200" y2="629" stroke="rgba(166,255,0,0.08)" stroke-width="1"/>
+  <line x1="0" y1="0" x2="0" y2="630" stroke="rgba(166,255,0,0.08)" stroke-width="1"/>
+  <line x1="1199" y1="0" x2="1199" y2="630" stroke="rgba(166,255,0,0.08)" stroke-width="1"/>
+
+  <!-- Corner accents -->
+  <path d="M0,0 L60,0 M0,0 L0,60" stroke="#A6FF00" stroke-width="2.5" fill="none"/>
+  <path d="M1200,0 L1140,0 M1200,0 L1200,60" stroke="#A6FF00" stroke-width="2.5" fill="none"/>
+  <path d="M0,630 L60,630 M0,630 L0,570" stroke="#A6FF00" stroke-width="2.5" fill="none"/>
+  <path d="M1200,630 L1140,630 M1200,630 L1200,570" stroke="#A6FF00" stroke-width="2.5" fill="none"/>
+
+  <!-- Cockroach (right side, simplified) -->
+  <!-- Antennae -->
+  <path d="M 870 200 C 850 175 820 150 790 125" stroke="#A6FF00" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M 930 200 C 950 175 980 150 1010 125" stroke="#A6FF00" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <circle cx="790" cy="125" r="5" fill="#A6FF00" filter="url(#eyeGlow)"/>
+  <circle cx="1010" cy="125" r="5" fill="#A6FF00" filter="url(#eyeGlow)"/>
+  <!-- Legs left -->
+  <path d="M 838 285 L 778 260 L 748 248" stroke="#3E6008" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M 832 330 L 768 318 L 735 308" stroke="#3E6008" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M 836 378 L 775 372 L 742 362" stroke="#3E6008" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Legs right -->
+  <path d="M 962 285 L 1022 260 L 1052 248" stroke="#3E6008" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M 968 330 L 1032 318 L 1065 308" stroke="#3E6008" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M 964 378 L 1025 372 L 1058 362" stroke="#3E6008" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Body -->
+  <ellipse cx="900" cy="350" rx="80" ry="130" fill="#2A4A08"/>
+  <ellipse cx="900" cy="350" rx="75" ry="125" fill="#3E6008"/>
+  <!-- Thorax -->
+  <ellipse cx="900" cy="245" rx="66" ry="34" fill="#3E6008"/>
+  <!-- Head -->
+  <ellipse cx="900" cy="202" rx="52" ry="46" fill="#3E6008"/>
+  <!-- Eyes -->
+  <circle cx="878" cy="190" r="16" fill="#CC0000" filter="url(#eyeGlow)"/>
+  <circle cx="922" cy="190" r="16" fill="#CC0000" filter="url(#eyeGlow)"/>
+  <circle cx="875" cy="186" r="7" fill="#880000"/>
+  <circle cx="919" cy="186" r="7" fill="#880000"/>
+  <circle cx="872" cy="183" r="3" fill="rgba(255,255,255,0.9)"/>
+  <circle cx="916" cy="183" r="3" fill="rgba(255,255,255,0.9)"/>
+  <!-- Shine -->
+  <ellipse cx="885" cy="330" rx="32" ry="72" fill="rgba(166,255,0,0.1)"/>
+
+  <!-- MAIN TEXT -->
+  <!-- COCKROACH -->
+  <text x="72" y="195"
+    font-family="'Arial Black', 'Impact', sans-serif"
+    font-size="118"
+    font-weight="900"
+    fill="url(#textGrad)"
+    letter-spacing="-3"
+  >COCKROACH</text>
+
+  <!-- JANTA PARTY -->
+  <text x="72" y="320"
+    font-family="'Arial Black', 'Impact', sans-serif"
+    font-size="118"
+    font-weight="900"
+    fill="url(#textGrad)"
+    letter-spacing="-3"
+  >JANTA PARTY</text>
+
+  <!-- Separator line -->
+  <line x1="72" y1="345" x2="680" y2="345" stroke="rgba(166,255,0,0.3)" stroke-width="1"/>
+
+  <!-- Tagline -->
+  <text x="72" y="388"
+    font-family="'Arial', sans-serif"
+    font-size="24"
+    font-weight="500"
+    fill="#888888"
+    letter-spacing="8"
+  >SURVIVAL OF THE CHEAPEST</text>
+
+  <!-- Stats row -->
+  <rect x="72" y="428" width="590" height="1" fill="rgba(166,255,0,0.15)"/>
+
+  <!-- Stat 1 -->
+  <text x="72" y="475" font-family="'Arial Black', sans-serif" font-size="32" font-weight="900" fill="#A6FF00">45.4%</text>
+  <text x="72" y="497" font-family="'Arial', sans-serif" font-size="11" fill="#555555" letter-spacing="2">YOUTH UNEMPLOYED</text>
+
+  <!-- Stat 2 -->
+  <text x="225" y="475" font-family="'Arial Black', sans-serif" font-size="32" font-weight="900" fill="#FFD84D">116</text>
+  <text x="225" y="497" font-family="'Arial', sans-serif" font-size="11" fill="#555555" letter-spacing="2">INTERNET SHUTDOWNS 2023</text>
+
+  <!-- Stat 3 -->
+  <text x="415" y="475" font-family="'Arial Black', sans-serif" font-size="32" font-weight="900" fill="#FF00A8">6%</text>
+  <text x="415" y="497" font-family="'Arial', sans-serif" font-size="11" fill="#555555" letter-spacing="2">SMART CITIES DONE (9 YRS)</text>
+
+  <!-- Bottom bar -->
+  <rect x="72" y="540" width="590" height="1" fill="rgba(255,255,255,0.06)"/>
+  <text x="72" y="566"
+    font-family="'Arial', monospace"
+    font-size="13"
+    fill="#444444"
+    letter-spacing="2"
+  >cockroachjanataparty.in — ALL DATA CITED FROM OFFICIAL GOVERNMENT SOURCES</text>
+
+  <!-- LIVE badge -->
+  <rect x="72" y="580" width="42" height="18" rx="3" fill="#C44900"/>
+  <text x="81" y="593" font-family="'Arial', sans-serif" font-size="9" font-weight="bold" fill="white" letter-spacing="1">LIVE</text>
+  <text x="120" y="593" font-family="'Arial', monospace" font-size="10" fill="#555" letter-spacing="1">BROADCASTING INCONVENIENT TRUTHS SINCE 2024</text>
+</svg>
