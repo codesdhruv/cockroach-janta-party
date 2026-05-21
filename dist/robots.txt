@@ -1,0 +1,24 @@
+﻿# Cockroach Janta Party — robots.txt
+# We survive every government. Even Googlebot.
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://cockroachjanataparty.in/sitemap.xml
+
+# Allow all crawlers full access
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+# No crawl delay — we are fast (unlike Smart Cities delivery)
+Crawl-delay: 0

@@ -1,0 +1,33 @@
+﻿{
+  "name": "Cockroach Janta Party",
+  "short_name": "CJP",
+  "description": "India's satirical political movement. Survival of the Cheapest. We document real governance failures with cited data.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#A6FF00",
+  "lang": "en-IN",
+  "dir": "ltr",
+  "orientation": "any",
+  "categories": ["news", "politics", "entertainment"],
+  "keywords": ["India politics", "political satire", "CJP", "governance accountability"],
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/og-image.png",
+      "sizes": "1200x630",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Cockroach Janta Party Homepage"
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
+}

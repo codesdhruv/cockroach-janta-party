@@ -1,0 +1,17 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" fill="#050505" rx="12"/>
+  <ellipse cx="32" cy="40" rx="12" ry="16" fill="#3E6008"/>
+  <ellipse cx="32" cy="22" rx="10" ry="9" fill="#3E6008"/>
+  <circle cx="27" cy="19" r="4" fill="#CC0000"/>
+  <circle cx="37" cy="19" r="4" fill="#CC0000"/>
+  <circle cx="26" cy="18" r="1.5" fill="white"/>
+  <circle cx="36" cy="18" r="1.5" fill="white"/>
+  <line x1="28" y1="14" x2="16" y2="4" stroke="#A6FF00" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="36" y1="14" x2="48" y2="4" stroke="#A6FF00" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="16" cy="4" r="2" fill="#A6FF00"/>
+  <circle cx="48" cy="4" r="2" fill="#A6FF00"/>
+  <line x1="22" y1="32" x2="8"  y2="26" stroke="#3E6008" stroke-width="2" stroke-linecap="round"/>
+  <line x1="21" y1="40" x2="6"  y2="38" stroke="#3E6008" stroke-width="2" stroke-linecap="round"/>
+  <line x1="42" y1="32" x2="56" y2="26" stroke="#3E6008" stroke-width="2" stroke-linecap="round"/>
+  <line x1="43" y1="40" x2="58" y2="38" stroke="#3E6008" stroke-width="2" stroke-linecap="round"/>
+</svg>
